@@ -1,12 +1,19 @@
-# Transformer Basics — build a GPT from scratch, step by step, in the browser
+# Transformer Basics — an interactive tutorial on how GPT-style models work
 
-An interactive, in-browser walkthrough of a GPT-style transformer, built
-entirely in plain JavaScript. No frameworks, no build step, no server-side
-model — every matrix multiply, softmax, and attention score runs live in
-your browser and is code you can read. The model uses randomly initialized
-weights (it is not trained), so the *point* is watching data change shape
-and flow through the real architecture correctly — right up to actually
-generating text with it — not producing sensible output.
+**This is a tutorial, not a language model.** It's a step-by-step,
+interactive explainer — in your browser, no frameworks or build step — that
+walks through how a GPT-style transformer actually works: tokenization,
+embeddings, attention, feedforward layers, and the generation loop, each as
+its own live, tweakable demo.
+
+Under the hood it does run the real mechanics — genuine matrix
+multiplications, softmax, attention, all in plain JavaScript you can read
+top to bottom — but the weights are randomly initialized and never trained.
+That's intentional: the goal is watching data flow through the
+architecture *correctly*, step by step, not producing a model that's
+actually useful for anything. Nothing here should be mistaken for "an LLM
+implemented in JS" — it's a teaching tool that happens to be built out of
+the same mechanical pieces a real one is.
 
 ## Running it
 
